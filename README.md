@@ -1,2 +1,1 @@
-# Mon carnet de recettes
-Mon carnet de recettes versionné
+# Mon carnet de recettes — Alessio
